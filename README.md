@@ -17,32 +17,13 @@
 
 ## Enterprise AI Solutions
 
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://solvexa.io/voice-agents/">
-        <img src="./assets/sol-voice.svg" alt="AI Voice Receptionist" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://solvexa.io/lead-generation/">
-        <img src="./assets/sol-speed.svg" alt="Speed-to-Lead Follow-up" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://solvexa.io/crm-automation/">
-        <img src="./assets/sol-crm.svg" alt="CRM &amp; Pipeline Automation" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://solvexa.io/workflow-automation/">
-        <img src="./assets/sol-workflow.svg" alt="Workflow Automation &amp; AI Assistants" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://solvexa.io/voice-agents/"><img src="./assets/sol-voice.svg" alt="AI Voice Receptionist" width="49%" /></a>
+  <a href="https://solvexa.io/lead-generation/"><img src="./assets/sol-speed.svg" alt="Speed-to-Lead Follow-up" width="49%" /></a>
+  <br />
+  <a href="https://solvexa.io/crm-automation/"><img src="./assets/sol-crm.svg" alt="CRM &amp; Pipeline Automation" width="49%" /></a>
+  <a href="https://solvexa.io/workflow-automation/"><img src="./assets/sol-workflow.svg" alt="Workflow Automation &amp; AI Assistants" width="49%" /></a>
+</p>
 
 <br />
 
@@ -63,20 +44,10 @@
 
 ## Flagship Engineering Repositories
 
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/i3usetsy-png/solvexa-r2-media-manager">
-        <img src="./assets/repo-r2.svg" alt="solvexa-r2-media-manager" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/i3usetsy-png/solvexa-spatial-web">
-        <img src="./assets/repo-spatial.svg" alt="solvexa-spatial-web" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/solvexa-ai/solvexa-r2-media-manager"><img src="./assets/repo-r2.svg" alt="solvexa-r2-media-manager" width="49%" /></a>
+  <a href="https://github.com/solvexa-ai/solvexa-spatial-web"><img src="./assets/repo-spatial.svg" alt="solvexa-spatial-web" width="49%" /></a>
+</p>
 
 <br />
 
