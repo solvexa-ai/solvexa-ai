@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="34" viewBox="0 0 174 34" role="img" aria-label="Book Free AI Audit">
+  <rect x="0.75" y="0.75" width="172.5" height="32.5" rx="8" fill="#7C3AED" stroke="#8B5CF6" stroke-width="1.2" />
+  <g transform="translate(12, 8.5) scale(0.7)"><path d="M8 2v2M16 2v2M3 9h18M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm5 10 2 2 4-4" fill="none" stroke="#A3E635" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="34" y="21.5" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Book Free AI Audit</text>
+</svg>

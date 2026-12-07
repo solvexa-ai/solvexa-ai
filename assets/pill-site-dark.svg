@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="34" viewBox="0 0 118 34" role="img" aria-label="solvexa.io">
+  <rect x="0.75" y="0.75" width="116.5" height="32.5" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+  <g transform="translate(12, 8.5) scale(0.7)"><circle cx="12" cy="12" r="9" fill="none" stroke="#A78BFA" stroke-width="1.9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18" fill="none" stroke="#A78BFA" stroke-width="1.7"/></g>
+  <text x="34" y="21.5" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600">solvexa.io</text>
+</svg>
