@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" role="img" aria-label="Solvexa Icon">
+  <g transform="translate(10,10) scale(0.2)">
+    <line x1="0" y1="0" x2="0" y2="-32" stroke="#0F172A" stroke-width="3.6" stroke-linecap="round" />
+    <line x1="0" y1="0" x2="0" y2="32" stroke="#0F172A" stroke-width="3.6" stroke-linecap="round" />
+    <line x1="0" y1="0" x2="-32" y2="0" stroke="#0F172A" stroke-width="3.6" stroke-linecap="round" />
+    <line x1="0" y1="0" x2="32" y2="0" stroke="#0F172A" stroke-width="3.6" stroke-linecap="round" />
+    <line x1="0" y1="0" x2="19.8" y2="-19.8" stroke="#0F172A" stroke-width="3.6" stroke-linecap="round" />
+    <line x1="0" y1="0" x2="19.8" y2="19.8" stroke="#0F172A" stroke-width="3.6" stroke-linecap="round" />
+    <line x1="0" y1="0" x2="-19.8" y2="19.8" stroke="#0F172A" stroke-width="3.6" stroke-linecap="round" />
+    <line x1="0" y1="0" x2="-19.8" y2="-19.8" stroke="#0F172A" stroke-width="3.6" stroke-linecap="round" />
+    <path d="M 0 -13.5 Q 3.7800000000000002 -3.7800000000000002 13.5 0 Q 3.7800000000000002 3.7800000000000002 0 13.5 Q -3.7800000000000002 3.7800000000000002 -13.5 0 Q -3.7800000000000002 -3.7800000000000002 0 -13.5 Z" fill="#0F172A" />
+    <g transform="translate(0,-32)"><path d="M 0 -11.5 Q 3.22 -3.22 11.5 0 Q 3.22 3.22 0 11.5 Q -3.22 3.22 -11.5 0 Q -3.22 -3.22 0 -11.5 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="3.2" /></g>
+    <g transform="translate(32,0)"><path d="M 0 -11.5 Q 3.22 -3.22 11.5 0 Q 3.22 3.22 0 11.5 Q -3.22 3.22 -11.5 0 Q -3.22 -3.22 0 -11.5 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="3.2" /></g>
+    <g transform="translate(0,32)"><path d="M 0 -11.5 Q 3.22 -3.22 11.5 0 Q 3.22 3.22 0 11.5 Q -3.22 3.22 -11.5 0 Q -3.22 -3.22 0 -11.5 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="3.2" /></g>
+    <g transform="translate(-32,0)"><path d="M 0 -11.5 Q 3.22 -3.22 11.5 0 Q 3.22 3.22 0 11.5 Q -3.22 3.22 -11.5 0 Q -3.22 -3.22 0 -11.5 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="3.2" /></g>
+    <g transform="translate(19.8,-19.8)"><path d="M 0 -10.5 Q 2.9400000000000004 -2.9400000000000004 10.5 0 Q 2.9400000000000004 2.9400000000000004 0 10.5 Q -2.9400000000000004 2.9400000000000004 -10.5 0 Q -2.9400000000000004 -2.9400000000000004 0 -10.5 Z" fill="#0F172A" /></g>
+    <g transform="translate(19.8,19.8)"><path d="M 0 -10.5 Q 2.9400000000000004 -2.9400000000000004 10.5 0 Q 2.9400000000000004 2.9400000000000004 0 10.5 Q -2.9400000000000004 2.9400000000000004 -10.5 0 Q -2.9400000000000004 -2.9400000000000004 0 -10.5 Z" fill="#0F172A" /></g>
+    <g transform="translate(-19.8,19.8)"><path d="M 0 -10.5 Q 2.9400000000000004 -2.9400000000000004 10.5 0 Q 2.9400000000000004 2.9400000000000004 0 10.5 Q -2.9400000000000004 2.9400000000000004 -10.5 0 Q -2.9400000000000004 -2.9400000000000004 0 -10.5 Z" fill="#0F172A" /></g>
+    <g transform="translate(-19.8,-19.8)"><path d="M 0 -10.5 Q 2.9400000000000004 -2.9400000000000004 10.5 0 Q 2.9400000000000004 2.9400000000000004 0 10.5 Q -2.9400000000000004 2.9400000000000004 -10.5 0 Q -2.9400000000000004 -2.9400000000000004 0 -10.5 Z" fill="#0F172A" /></g>
+    </g>
+</svg>
